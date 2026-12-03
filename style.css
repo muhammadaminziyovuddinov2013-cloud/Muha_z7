@@ -1,0 +1,39 @@
+div {
+    background-color: green;
+    padding: 30px;
+    border: 10px groove rgb(255, 170, 0);
+    border-radius: 20px;
+}
+
+h1 {
+    background-color: #ff0000;
+    border: 12px double yellow;
+    padding-top: 20px;
+    padding-left: 50px;
+    padding-bottom: 30px;
+    border-radius: 50px 0px;
+}
+
+ul {
+    background-color: blue;
+    list-style: none;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+li {
+    background-color: yellow;
+    padding: 10px;
+    border: 3px solid;
+    margin: 15px;
+    border-radius: 50px 0px;
+    text-align: center;
+    font-size: 60px;
+    box-shadow: 3px 4px 5px rgb(6, 255, 168);
+}
+
+li:hover {
+    box-shadow: 3px 4px 5px white;
+    background-color: blue;
+    color: white;
+}

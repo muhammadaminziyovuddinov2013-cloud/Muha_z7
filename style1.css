@@ -1,0 +1,147 @@
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+body {
+    background: #0ed3ed;
+    background: radial-gradient(circle, rgba(14, 211, 237, 1) 0%, rgba(22, 99, 224, 1) 23%, rgba(153, 148, 148, 1) 48%, rgba(228, 216, 240, 1) 76%, rgba(0, 112, 125, 1) 100%, rgba(0, 34, 255, 1) 100%);
+}
+
+h1 {
+    font-size: 60px;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 60px;
+    margin-top: 0px;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+}
+
+.cards {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+}
+
+.card {
+    width: 300px;
+    border: 2px solid;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    animation: animatsiya 2s 1 ease;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+}
+
+.card:hover {
+    box-shadow: 0px 0px 10px blue;
+}
+
+.image {
+    border-radius: 20px;
+}
+
+p {
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 30px;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+}
+
+p:hover {
+    background-color: rgb(0, 255, 8);
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    margin-right: 20px;
+    color: white;
+    font-size: 20px;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+}
+
+button:active {
+    background-color: rgb(165, 106, 219);
+}
+
+span {
+    background-color: blueviolet;
+    position: absolute;
+    padding: 5px 15px;
+    border-radius: 40px 0px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, 0.76);
+
+}
+
+span:hover {
+    background-color: blueviolet;
+    box-shadow: 5px 5px 4px rgb(0, 0, 0);
+}
+
+.bxs-star {
+    font-size: 40px;
+    color: yellow;
+}
+
+.bxs-star-half {
+    font-size: 40px;
+    color: yellow;
+}
+
+@keyframes animatsiya {
+    0% {
+        transform: rotatex(0deg) scale(0);
+    }
+    100% {
+        transform: rotatex(360deg)
+    }
+}
